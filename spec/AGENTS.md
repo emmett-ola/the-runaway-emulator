@@ -78,3 +78,9 @@ tag. `check-project.py` reports 16/16 and `check-baseline.py` 3/7; the baseline 
 environment files not ignored, no container definition) are this archived demonstration's recorded
 state, not new findings. RUN is archived and reactivatable: the stamp records where it was read, not
 that it is maintained.
+
+A later framework commit, `1fec09ae56660d9ceed0ebaa0df0bfd6f505beab`, corrected the framework's own
+propagation record and changed no rule. This stamp still names `d124fa08…`, so `check-aside.py` reports
+`BEHIND` by that one commit: the stamp line is in this protected file, and rewriting it waits for the
+owner's approval. The commit that carries this note is also unpushed — the remote is GitHub, and adding
+to a public history is the owner's decision.
