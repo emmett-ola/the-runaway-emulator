@@ -69,7 +69,7 @@ commit (alias resolution plus served-byte sha256). A release whose CI is red is 
 This project follows the ASIDE standard; run `<aside>/tools/check-aside.py .` from the repository
 root to compare the stamp with the framework checkout.
 
-aside: 0dd60a848c43274db6b76d0fbf0551fbef0f3eb2
+aside: d05a224f99669c3035c8e9a51454fba46d1cb4d8
 
 Read against the consolidated rules on 2026-11-27: standard §3 fixes what delivered, verified,
 accepted, deployed and promoted mean — acceptance is the owner's, after the test deployment — and
@@ -79,9 +79,7 @@ environment files not ignored, no container definition) are this archived demons
 state, not new findings. RUN is archived and reactivatable: the stamp records where it was read, not
 that it is maintained.
 
-A later framework commit, `0dd60a848c43274db6b76d0fbf0551fbef0f3eb2`, states the branch rule this
-repository already follows — commits land on `develop` (or a `dev/*` branch before its merge), and
-`testing` and `main` only fast-forward — and this stamp names it. The write to this file and the push
-were authorized by the owner on 2026-11-27. The framework then added the hotfix-repair path and MVP
-mode (`0b8ec9c1f538fa0fe1d537c9b9426b823e4425db`); the stamp follows on the next authorised write to
-this file.
+A later framework revision on 2026-11-27 states the branch rule this repository already follows —
+commits land on `develop` (or a `dev/*` branch before its merge), and `testing` and `main` only
+fast-forward — and adds the repair path for a hotfix that lands on either of them, plus a declared MVP
+mode (baseline §6.1).
