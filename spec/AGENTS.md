@@ -82,4 +82,6 @@ that it is maintained.
 A later framework commit, `0dd60a848c43274db6b76d0fbf0551fbef0f3eb2`, states the branch rule this
 repository already follows — commits land on `develop` (or a `dev/*` branch before its merge), and
 `testing` and `main` only fast-forward — and this stamp names it. The write to this file and the push
-were authorized by the owner on 2026-11-27.
+were authorized by the owner on 2026-11-27. The framework then added the hotfix-repair path and MVP
+mode (`0b8ec9c1f538fa0fe1d537c9b9426b823e4425db`); the stamp follows on the next authorised write to
+this file.
