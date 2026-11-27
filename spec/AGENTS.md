@@ -63,3 +63,18 @@ commit (alias resolution plus served-byte sha256). A release whose CI is red is 
   history keeps them); reviving them is a new version with its own evidence.
 - Cloud operation stays off until the owner opens it. See [cloud](facts/cloud.md).
 - Nothing here is published outside the internal host without an owner decision.
+
+## ASIDE
+
+This project follows the ASIDE standard; run `<aside>/tools/check-aside.py .` from the repository
+root to compare the stamp with the framework checkout.
+
+aside: d124fa08bd3056e37cb1e9a5a14c448f3b9306d3
+
+Read against the consolidated rules on 2026-11-27: standard §3 fixes what delivered, verified,
+accepted, deployed and promoted mean — acceptance is the owner's, after the test deployment — and
+§5.4 states that a commit's identity is read after the commit and written in a later record or the
+tag. `check-project.py` reports 16/16 and `check-baseline.py` 3/7; the baseline gaps (no `scripts/`,
+environment files not ignored, no container definition) are this archived demonstration's recorded
+state, not new findings. RUN is archived and reactivatable: the stamp records where it was read, not
+that it is maintained.
