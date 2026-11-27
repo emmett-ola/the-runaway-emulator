@@ -69,7 +69,7 @@ commit (alias resolution plus served-byte sha256). A release whose CI is red is 
 This project follows the ASIDE standard; run `<aside>/tools/check-aside.py .` from the repository
 root to compare the stamp with the framework checkout.
 
-aside: 1fec09ae56660d9ceed0ebaa0df0bfd6f505beab
+aside: 0dd60a848c43274db6b76d0fbf0551fbef0f3eb2
 
 Read against the consolidated rules on 2026-11-27: standard §3 fixes what delivered, verified,
 accepted, deployed and promoted mean — acceptance is the owner's, after the test deployment — and
@@ -79,6 +79,7 @@ environment files not ignored, no container definition) are this archived demons
 state, not new findings. RUN is archived and reactivatable: the stamp records where it was read, not
 that it is maintained.
 
-A later framework commit, `1fec09ae56660d9ceed0ebaa0df0bfd6f505beab`, corrected the framework's own
-propagation record and changed no rule; this stamp names it. The write to this file and the push were
-authorized by the owner on 2026-11-27.
+A later framework commit, `0dd60a848c43274db6b76d0fbf0551fbef0f3eb2`, states the branch rule this
+repository already follows — commits land on `develop` (or a `dev/*` branch before its merge), and
+`testing` and `main` only fast-forward — and this stamp names it. The write to this file and the push
+were authorized by the owner on 2026-11-27.
