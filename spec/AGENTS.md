@@ -69,7 +69,7 @@ commit (alias resolution plus served-byte sha256). A release whose CI is red is 
 This project follows the ASIDE standard; run `<aside>/tools/check-aside.py .` from the repository
 root to compare the stamp with the framework checkout.
 
-aside: bed5b64d7915dd87729b9451af3898ef2384308a
+aside: eb48711c27e91f805d4dee566184100af08da02b
 
 Read against the consolidated rules on 2026-11-27: standard §3 fixes what delivered, verified,
 accepted, deployed and promoted mean — acceptance is the owner's, after the test deployment — and
