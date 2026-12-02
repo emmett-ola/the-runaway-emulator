@@ -69,7 +69,7 @@ commit (alias resolution plus served-byte sha256). A release whose CI is red is 
 This project follows the ASIDE standard; run `<aside>/tools/check-aside.py .` from the repository
 root to compare the stamp with the framework checkout.
 
-aside: d05a224f99669c3035c8e9a51454fba46d1cb4d8
+aside: bed5b64d7915dd87729b9451af3898ef2384308a
 
 Read against the consolidated rules on 2026-11-27: standard §3 fixes what delivered, verified,
 accepted, deployed and promoted mean — acceptance is the owner's, after the test deployment — and
@@ -83,3 +83,16 @@ A later framework revision on 2026-11-27 states the branch rule this repository 
 commits land on `develop` (or a `dev/*` branch before its merge), and `testing` and `main` only
 fast-forward — and adds the repair path for a hotfix that lands on either of them, plus a declared MVP
 mode (baseline §6.1).
+
+A later framework revision on 2026-12-02 — rule changes end at
+`f83f166ca532f68585c6e73a218ee60871205f23` — adds the release-order rule: versions land in the order
+their commits reach `develop`, one at a time and ascending, a number being a reservation until its
+first commit lands and an identity after. `check-project.py` check 13 measures it from the tags, and
+this repository's tags already ascend. The same revision adds the design step for a UI-facing
+increment (three to five grounded variants chosen by the owner before the contract, with the design
+language in `spec/facts/design.md` and a correction the owner makes twice written there), and the
+platform-before-a-dependency rule, whose lookup runs only on a medium or large change. Both reference
+packs are installed in the host's agent skill store, and their own wording is evidence, not
+authority. Re-measured at `bed5b64d7915dd87729b9451af3898ef2384308a`: `CURRENT`, `17/17` — one check
+higher because release order is now measured — and `3/7` unchanged. RUN stays archived: the stamp
+records where it was read, not that it is maintained.
